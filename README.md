@@ -9,10 +9,10 @@
 - ⚡ Fun fact: I like playing mobile game 🎮 and watching anime 🎆
 - 👤 MBTI: INFJ✨
   
-## Languages
-[![My Skills](https://skillicons.dev/icons?i=java,js,python,cpp,html,css,mysql,postgres,php&theme=light)](https://skillicons.dev)
+## Languages & Frameworks
+[![My Skills](https://skillicons.dev/icons?i=java,js,python,cpp,html,css,mysql,postgres,php,express,react,nodejs&theme=light)](https://skillicons.dev)
 
-## Familiar Tools
+## Tools
 [![Technologies](https://skillicons.dev/icons?i=ubuntu,anaconda,vscode,visualstudio,aws,docker,idea,linux,postman,powershell,arduino&theme=light)](https://skillicons.dev)
 
 
