@@ -14,8 +14,8 @@
 
 ## Tools
 [![Technologies](https://skillicons.dev/icons?i=ubuntu,anaconda,vscode,visualstudio,aws,docker,idea,linux,postman,powershell,arduino&theme=light)](https://skillicons.dev)
-
-
+ 
+![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=Bayardorj)
 ## Most used Languages
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Bayardorj&layout=compact)
 
